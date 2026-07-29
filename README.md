@@ -1,3 +1,7 @@
+## If MDM made it so that you only have standard permissions over your Mac, you came to the right place. Good job!
+
+🟢 [**→ Click Here! ←**](#the-simple-version-tldr)
+
 # Evil Maid — macOS Privilege Escalation via Recovery Mode
 
 > Educational / Authorized Testing Only
@@ -7,12 +11,6 @@
 ---
 
 This is a tool I made through macOS redteaming research and I felt it necessary to document this as at some point I was in the locked out of my own Mac MDM challenge. (**I would have wished I had this 😂**)  This works on macOS Sequoia and untested on Tahoe (ikely to work). 
-
-
-## If MDM made it so that you only have standard permissions over your Mac, you came to the right place. Good job!
-
-🟢 [**→ Click Here! ←**](#the-simple-version-tldr)
-
 
 ## Two Paths to Root
 
