@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+._.DS_Store
+
+# Thumbnails
+._*
+
+# Files that might appear on external media
+.Spotlight-V100
+.Trashes
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.dylib
+*.bundle
+
+# Editors
+.vscode/
+.idea/
+*.sublime-*
+
+# Secrets / test payloads (don't commit a prebuilt binary)
+*.payload
+*.bin
+payload/
+
+# Temporary files
+*.log
+*.tmp
